@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  participant_code: MyString
+  answers: MyText
+  submitted_at: 2025-10-22 20:44:19
+  survey: one
+
+two:
+  participant_code: MyString
+  answers: MyText
+  submitted_at: 2025-10-22 20:44:19
+  survey: two

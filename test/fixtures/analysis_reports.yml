@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  report_type: MyString
+  result_json: MyText
+  scale: one
+  user: one
+
+two:
+  report_type: MyString
+  result_json: MyText
+  scale: two
+  user: two
